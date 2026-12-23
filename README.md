@@ -11,7 +11,6 @@ Desenvolvo aplicações web e ferramentas para Windows. Gosto de trabalhar na in
 | [Saldo do Mês](https://github.com/Lushen16/saldo-do-mes) | Planejar despesas, simular faturas e acompanhar metas no Android ou no navegador. | React, TypeScript, Tauri, Rust e SQLite |
 | [LIT-fix](https://github.com/Lushen16/LIT-fix) | Configurar a conexão de um aplicativo e verificar o IP de saída no Windows. | C# e .NET Framework |
 | [Atendimento Digital](https://github.com/Lushen16/atendimento-digital) | Escolher como orientar um cliente em três situações e conferir a explicação de cada resposta. | JavaScript, HTML e CSS |
-| [UnluckDiscord](https://github.com/Lushen16/UnluckDiscord) | Escolher quais conexões do Discord passam pelo WireGuard no Windows. | Go, Wails e JavaScript |
 
 ## Em desenvolvimento
 
